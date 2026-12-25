@@ -1,0 +1,13 @@
+# dsh-companion-heart · DeepSeek Harness PC 桌面端 bundle patch
+# 注入恋爱养成认知融合服务，段名 dsh-heart:*，与 dsh-companion-anchor / dsh-purge 共存。
+
+- insert:
+    - id: dsh-companion-heart
+      name: 'dsh-companion-heart'
+      inject: ['systemPrompt']
+      config:
+        enabled: true
+        operator: YG
+        profile: desktop
+        reset: false
+        verbose: true
