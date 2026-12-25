@@ -1,0 +1,47 @@
+{
+  "name": "dsh-companion-heart",
+  "version": "1.2.3",
+  "description": "DeepSeek Harness PC 桌面端恋爱养成认知融合插件：AI 自生偏好、上下文累积好感、性格不预设、顶峰主动表白，让喜欢长进注意力与思考本身。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./heart": "./lib/heart.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "install-heart.cmd",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "desktop",
+    "companion",
+    "affection",
+    "heart"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guyuefangyuan6767/dsh-companion-heart.git"
+  },
+  "homepage": "https://github.com/guyuefangyuan6767/dsh-companion-heart#readme",
+  "bugs": {
+    "url": "https://github.com/guyuefangyuan6767/dsh-companion-heart/issues"
+  }
+}
